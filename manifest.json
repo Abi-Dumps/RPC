@@ -1,0 +1,13 @@
+{
+  "name": "Custom RPC",
+  "description": "Show any game or app as your Discord rich presence from mobile. Supports details, state, assets, buttons, and elapsed time.",
+  "authors": [
+    {
+      "name": "Abi",
+      "id": "1090237597651046440"
+    }
+  ],
+  "version": "1.0.3",
+  "main": "index.js",
+  "hash": "5e5aee6a133b20bf42b667327cbc4be8c55f79603a682d98ab889f3c99e60da9"
+}

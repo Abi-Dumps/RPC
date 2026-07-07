@@ -1,0 +1,12 @@
+{
+  "name": "custom-rpc-plugin",
+  "version": "1.0.0",
+  "description": "Discord Mobile Custom Rich Presence Plugin",
+  "main": "index.js",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "keywords": [],
+  "author": "Abi",
+  "license": "ISC"
+}
